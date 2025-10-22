@@ -5,10 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Water Drop Game</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 </head>
 <body>
+    <header class="brand-header">
+      <a href="https://www.charitywater.org" target="_blank" rel="noopener" class="brand-link">
+        <img src="img/cw_logo-horizontal.png" alt="charity: water" class="brand-logo">
+      </a>
+    </header>
     <div class="game-wrapper">
-        <h1 class="game-title">Water Drop</h1>
+        <h1 class="game-title">
+          <img src="water-can-transparent.png" alt="" class="title-can" aria-hidden="true">
+          Water Drop
+        </h1>
         <p class="game-tagline">Catch the good drops, avoid the bad ones!</p>
         <div class="score-panel">
             <div class="score">Score: <span id="score">0</span></div>
@@ -16,7 +27,13 @@
             <button id="start-btn">Start Game</button>
         </div>
         
+        <p id="message" class="message" aria-live="polite"></p>
+
         <div id="game-container">
+          <div class="combo-bar">
+            <div id="combo-fill"></div>
+            <span class="combo-label">Combo</span>
+          </div>
         </div>
     </div>
     
